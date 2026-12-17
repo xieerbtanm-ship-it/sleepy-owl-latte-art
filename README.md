@@ -1,10 +1,8 @@
 # Sleepy Owl Latte Art
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff6b35)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
-[![bounty slug](https://img.shields.io/badge/bounty-u--anhtan7d123--brewed--to--perfection--a--sleepy--owl--ce6116db-blue)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
-[![rank](https://img.shields.io/badge/rank-pending-lightgrey)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
-[![reward](https://img.shields.io/badge/reward-see_bounty-gold)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
-[![repo](https://img.shields.io/badge/repo-xieerbtanm--ship--it%2Fsleepy--owl--latte--art-black)](https://github.com/xieerbtanm-ship-it/sleepy-owl-latte-art)
+[![make.fun bounty](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
+[![rank](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/xieerbtanm-ship-it/sleepy-owl-latte-art/rank.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
+[![reward](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/xieerbtanm-ship-it/sleepy-owl-latte-art/reward.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
 
 A tiny sleepy owl barista in a teal cafe apron — one eye wide open, the
 other half-shut under a heavy lid, feathers ruffled, Zzz drifting overhead —
